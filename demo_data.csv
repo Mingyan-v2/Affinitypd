@@ -1,0 +1,7 @@
+smiles,protein_seq,pkd
+c1ccccc1O,ACDEFGH,5.2
+CC(=O)O,AAAAAAA,4.8
+C1CCCCC1,FGHIKLM,6.1
+N#Cc1ccccc1,LMNPQRS,5.5
+COc1ccccc1,STVWYAC,4.9
+c1cncnc1,DEFGHIK,5.7

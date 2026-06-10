@@ -1,0 +1,19 @@
+# 核心深度学习框架
+torch==2.5.0
+torchvision==0.20.0
+
+# PyTorch Geometric 全套依赖（GAT/图网络必备）
+torch_geometric==2.5.3
+torch_scatter==2.1.2
+torch_sparse==0.6.18
+torch_spline_conv==1.2.2
+
+# 分子处理库
+rdkit-pypi==2023.9.5
+
+# 数据处理 & 可视化
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+scikit-learn>=1.2.0
